@@ -259,6 +259,105 @@ section h2 {
     object-fit: cover;
  
 }
+/* ======================================================== */
+/* GAYA UNTUK BAGIAN PROYEK AKADEMIS (SESUAI GAMBAR ANDA) */
+/* Letakkan ini di bawah style .project-card sebelumnya   */
+/* ======================================================== */
+
+#academic-projects {
+    background-color: #e9ecef; /* Warna latar belakang abu-abu muda */
+    padding: 80px 7%;
+}
+
+#academic-projects h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #343a40;
+    margin-bottom: 40px;
+}
+
+/* Gaya untuk Kartu Utama */
+.academic-project-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #ffffff; /* Kartu berwarna putih */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08); /* Shadow yang lembut */
+    max-width: 1100px;
+    margin: 0 auto; /* Membuat kartu berada di tengah */
+}
+
+.academic-project-image {
+    flex: 1; /* Membuat gambar dan teks berbagi ruang */
+    max-width: 50%;
+}
+
+.academic-project-image img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.academic-project-details {
+    flex: 1;
+    max-width: 50%;
+}
+
+.academic-project-details h3 {
+    font-size: 1.8rem;
+    color: #212529;
+    margin-bottom: 15px;
+}
+
+.academic-project-details p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #495057;
+    margin-bottom: 30px;
+}
+
+/* Gaya untuk Tombol Gelap */
+.tombol-proyek.btn-dark {
+    background-color: #343a40;
+    color: #ffffff;
+    border-color: #343a40;
+}
+
+.tombol-proyek.btn-dark:hover {
+    background-color: #495057;
+    border-color: #495057;
+}
+
+/* Gaya khusus untuk tombol GitHub gelap */
+.tombol-proyek.btn-dark.github-btn {
+    background-color: #212529;
+    border-color: #212529;
+}
+.tombol-proyek.btn-dark.github-btn:hover {
+    background-color: #343a40;
+    border-color: #343a40;
+}
+
+
+/* -- Penyesuaian untuk Tampilan Responsif -- */
+@media (max-width: 992px) {
+    .academic-project-card {
+        flex-direction: column; /* Tata letak menjadi atas-bawah */
+        text-align: center;
+        gap: 40px;
+    }
+
+    .academic-project-image,
+    .academic-project-details {
+        max-width: 100%; /* Lebar menjadi penuh */
+    }
+
+    .academic-project-details .project-buttons {
+        justify-content: center; /* Tombol menjadi di tengah */
+    }
+}
 
 
 
