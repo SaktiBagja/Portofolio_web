@@ -1,342 +1,130 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Modern - Sakti Bagja</title>
-    
-    <link rel="stylesheet" href="style.css">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f0e6">
+  <meta name="description" content="Portfolio Sakti Bagja — Web Developer, Sistem Informasi, dan creative problem solver.">
+  <title>Sakti Bagja — Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-
-    <header>
-        <div class="logo">Sakti.B</div>
-        <nav class="main-nav">
-            <ul>
-                <li><a href="#tentang">Tentang Saya</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#sertifikat">Sertifikat</a></li>
-                <li><a href="#proyekakademis">Proyek Akademis</a></li>
-                <li><a href="#kontak">Kontak</a></li>
-            </ul>
-        </nav>
-        <div class="header-tools">
-             <button id="darkModeToggle" class="theme-toggle-btn">
-                <i class="fas fa-moon"></i>
-            </button>
-            <button class="hamburger-btn" id="hamburgerBtn">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </header>
-
-    <div class="mobile-nav" id="mobileNav">
-        <a href="#tentang">Tentang Saya</a>
-        <a href="#skills">Skills</a>
-        <a href="#sertifikat">Sertifikat</a>
-        <a href="#ProyekAkademis">Proyek Akademis</a>
-        <a href="#kontak">Kontak</a>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Sakti Bagja, ke beranda">sakti<span>.</span>b</a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a href="#about">About</a><a href="#works">Works</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Ganti tema" title="Ganti tema"><i class="fa-solid fa-moon"></i></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span></button>
     </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi mobile" hidden>
+    <a href="#about">About <span>01</span></a><a href="#works">Works <span>02</span></a><a href="#skills">Skills <span>03</span></a><a href="#certificates">Certificates <span>04</span></a><a href="#contact">Contact <span>05</span></a>
+  </nav>
 
-    <main>
-        <section id="tentang">
-            <div class="tentang-container" data-aos="fade-in" data-aos-duration="1000">
-                <div class="biodata">
-                    <img src="images/Fotoprofil.jpg" alt="Foto Sakti Bagja" class="foto-profil" data-aos="zoom-in" data-aos-delay="200">
-                    <h2 data-aos="fade-up" data-aos-delay="400">Sakti Bagja</h2>
-                    <p data-aos="fade-up" data-aos-delay="500">Program Studi: Sistem Informasi</p>
-                    <p class="role" data-aos="fade-up" data-aos-delay="600">Web Developer</p>
-                    <a href="dokumen/CV TERBARU SAKTI 2025 (2).pdf" download class="tombol-cv" data-aos="fade-up" data-aos-delay="700">
-                        <i class="fas fa-download"></i> Unduh CV
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" data-aos="fade-up">
-    <h2>Skills</h2>
-    <div class="skills-container">
-        <div class="skill-item" data-aos="fade-up" data-aos-delay="100"><i class="fab fa-python"></i><span>Python</span></div>
-        <div class="skill-item" data-aos="fade-up" data-aos-delay="200"><i class="fab fa-laravel"></i><span>PHP Laravel</span></div>
-        <div class="skill-item" data-aos="fade-up" data-aos-delay="300"><i class="fab fa-html5"></i><span>HTML</span></div>
-        <div class="skill-item" data-aos="fade-up" data-aos-delay="400"><i class="fab fa-css3-alt"></i><span>CSS</span></div>
-        
-        <div class="skill-item" data-aos="fade-up" data-aos-delay="500"><i class="fas fa-file-alt"></i><span>Microsoft Office</span></div>
-    </div>
-</section>
-
-        <section id="sertifikat" data-aos="fade-up">
-            <h2>Sertifikat</h2>
-            <div class="sertifikat-gallery">
-                <img src="images/Sertifikat kompetensi.png" alt="Sertifikat 1" data-aos="zoom-in-up" data-aos-delay="100">
-                <img src="images/Sertifikat Orientasi akademik.png" alt="Sertifikat 2" data-aos="zoom-in-up" data-aos-delay="200">
-                <img src="images/SertifikatUjikomSMK.jpg" alt="Sertifikat 3" data-aos="zoom-in-up" data-aos-delay="300">
-                <img src="images/SertifikatPKL.jpg" alt="Sertifikat 4" data-aos="zoom-in-up" data-aos-delay="400">
-                <img src="images/Sertifikat Seminar Motivasi.png" alt="Sertifikat 5" data-aos="zoom-in-up" data-aos-delay="500">
-                <img src="images/Sertifikat wajib entrepreneur.png" alt="Sertifikat 6" data-aos="zoom-in-up" data-aos-delay="600">
-            </div>
-        </section>
-
-       <!-- <section id="proyekakademis" data-aos="fade-up">
-    <h2>Proyek Akademis</h2>
-
-    <div class="portofolio-container">
-
-        <div class="project-card" data-aos="fade-right">
-    <img src="images/GambarProyek.png" alt="Gambar Proyek 1">
-    
-    <div class="project-info">
-        <h3>Penjualan E-commerce Gadget Berbasis WebSite</h3>
-        <p>Sebuah platform e-commerce fungsional penuh yang dibangun dari awal untuk penjualan gadget. Proyek ini mencakup...</p>
-        
-        <div class="project-buttons">
-            <a href="#" class="tombol-proyek" data-modal-target="#proyek1-modal">Lihat Detail</a>
-            
-            <a href="https://github.com/SaktiBagja/Fasma/" target="_blank" class="tombol-proyek github-btn">
-                <i class="fab fa-github"></i> GitHub
-            </a>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO / 2026</p>
+        <h1>Hi, I'm<br><span class="name-highlight">Sakti Bagja</span><span class="asterisk">✳</span></h1>
+        <div class="hero-bottom">
+          <p class="hero-description">A curious <strong>Web Developer</strong> who loves turning ideas into useful digital experiences. Exploring code, design, and everything in between.</p>
+          <a class="round-link" href="#works" aria-label="Jelajahi project"><i class="fa-solid fa-arrow-down"></i></a>
         </div>
-    </div>
-</div>
-</section>
+        <div class="hero-tags"><span>WEB DEVELOPMENT</span><span>CREATIVE THINKING</span><span>SYSTEM INFORMATION</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Ilustrasi kreatif">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sticker sticker-top">LET'S MAKE<br>IT WORK!</div>
+        <div class="art-card"><span class="card-index">SB / 01</span><div class="art-monogram">S<span>.</span>B</div><span class="card-caption">CREATIVE<br>DEVELOPER</span></div>
+        <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div><div class="art-spark spark-three">✳</div>
+        <div class="art-sticker sticker-bottom">IDEAS<br>IN MOTION ↗</div>
+      </div>
+      <div class="hero-side-note">BASED IN BOGOR, INDONESIA</div>
+    </section>
 
-<div class="modal" id="proyek1-modal">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <div class="modal-body">
-            <img src="images/GambarProyek.png" alt="Gambar Proyek 1" class="modal-img">
-            <h2>Penjualan E-commerce Gadget Berbasis Website</h2>
-            
-            <div class="project-details">
-                <p>
-                    Ini adalah deskripsi yang lebih panjang dan mendetail tentang proyek E-commerce Anda.
-                    Jelaskan tantangan yang dihadapi, solusi yang Anda implementasikan, dan teknologi spesifik yang digunakan.
-                </p>
-                
-                <h3>Fitur Utama:</h3>
-                <ul>
-                    <li><i class="fas fa-check-circle"></i> Otentikasi Pengguna (Login & Registrasi)</li>
-                    <li><i class="fas fa-check-circle"></i> Katalog Produk dengan Pencarian dan Filter</li>
-                    <li><i class="fas fa-check-circle"></i> Keranjang Belanja dan Proses Checkout</li>
-                    <li><i class="fas fa-check-circle"></i> Integrasi Pembayaran (Simulasi)</li>
-                    <li><i class="fas fa-check-circle"></i> Panel Admin untuk Manajemen Produk dan Pesanan</li>
-                </ul>
+    <div class="ticker" aria-label="Bidang yang diminati"><div class="ticker-track"><span>BUILD WITH PURPOSE</span><b>✳</b><span>DESIGN WITH CURIOSITY</span><b>✳</b><span>KEEP EXPLORING</span><b>✳</b><span>BUILD WITH PURPOSE</span><b>✳</b><span>DESIGN WITH CURIOSITY</span><b>✳</b><span>KEEP EXPLORING</span><b>✳</b></div></div>
 
-                <h3>Teknologi yang Digunakan:</h3>
-                <div class="tech-stack">
-                    <span>PHP Laravel</span>
-                    <span>MySQL</span>
-                    <span>HTML5</span>
-                    <span>CSS3</span>
-                    <span>JavaScript</span>
-                </div>
-            </div>
+    <section class="about section-wrap section-space" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / A LITTLE INTRO</p><h2>More than<br><span class="serif-accent">just a profile.</span></h2></div>
+      <div class="about-grid">
+        <div class="profile-panel reveal">
+          <div class="profile-frame"><img src="images/Fotoprofil2.jpg" alt="Foto profil Sakti Bagja" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="profile-fallback">SB<span>✳</span></div><span class="photo-label">THE HUMAN BEHIND THE CODE</span></div>
+          <div class="profile-meta"><span><i class="fa-solid fa-location-dot"></i> Bogor, Indonesia</span><span><i class="fa-solid fa-graduation-cap"></i> Sistem Informasi</span></div>
         </div>
-    </div>
-</div>
-                        
-                    </div>
-                </div>
-                 <div class="project-card" data-aos="fade-left" data-aos-delay="100">
-                    </div>
-            </div>
-        </section>
-       <section id="proyekakademis" data-aos="fade-up">
-    <h2>Proyek Akademis</h2>
-
-    <div class="portofolio-container">
-
-        <div class="project-card" data-aos="fade-right">
-    <img src="images/GambarProyek.png" alt="Gambar Proyek 1">
-    
-    <div class="project-info">
-        <h3>Penjualan E-commerce Gadget Berbasis WebSite</h3>
-        <p>Sebuah platform e-commerce fungsional penuh yang dibangun dari awal untuk penjualan gadget. Proyek ini mencakup...</p>
-        
-        <div class="project-buttons">
-            <a href="#" class="tombol-proyek" data-modal-target="#proyek1-modal">Lihat Detail</a>
-            
-            <a href="https://github.com/SaktiBagja/Fasma/" target="_blank" class="tombol-proyek github-btn">
-                <i class="fab fa-github"></i> GitHub
-            </a>
+        <div class="about-copy reveal"><p class="large-copy">I enjoy learning how things work — then finding ways to make them work better.</p><p>Saya Sakti Bagja, mahasiswa Program Studi Sistem Informasi yang tertarik pada pengembangan website dan teknologi. Saya senang mengeksplorasi ide, mempelajari hal baru, dan membangun solusi digital melalui proses yang terstruktur.</p><p>Di sini saya mengumpulkan project, proses belajar, dan karya yang pernah saya kerjakan. This is a growing space, so stay tuned!</p>
+          <a class="button button-dark" href="dokumen/CV TERBARU SAKTI 2025 (2).pdf" download>Download CV <i class="fa-solid fa-arrow-down"></i></a>
         </div>
-    </div>
-</div>
+      </div>
+    </section>
 
-</section>
-<section id="coffee-project">
-    <div class="academic-project-card">
-        <div class="academic-project-image">
-            <img src="images/proyek-akademis.png" alt="Proyek Website Kopi">
-        </div>
-        <div class="academic-project-details">
-            <h3>Penjualan Kopi Berbasis WebSite</h3>
-            <p>Sebuah landing page untuk kedai kopi modern, dirancang untuk menampilkan produk dan informasi brand secara menarik...</p>
-            <div class="project-buttons">
-                <a href="#" class="tombol-proyek btn-dark" data-modal-target="#proyek1-modal">Lihat Detail</a>
-                <a href="#" target="_blank" class="tombol-proyek btn-dark github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-            </div>
-        </div>
-    </div>
-    <div class="modal" id="proyek1-modal">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <div class="modal-body">
-            <img src="images/proyek-akademis.png" alt="Gambar Proyek 1" class="modal-img">
-            <h2>Penjualan Kopi Berbasis WebSite</h2>
-            
-            <div class="project-details">
-                <p>
-                    Sebuah landing page untuk kedai kopi modern ☕, dirancang untuk menampilkan produk dan informasi brand secara menarik. Proyek ini dibangun dari awal menggunakan HTML5 untuk struktur, CSS3 untuk styling, dan JavaScript untuk menambahkan interaktivitas dinamis pada halaman.
-                </p>
-                
-                <h3>Teknologi yang Digunakan:</h3>
-                <div class="tech-stack">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-</section> -->
-<section id="academic-projects">
-    <h2>Proyek Akademis</h2>
-    <div class="academic-project-card">
-        <div class="academic-project-image">
-            <img src="images/GambarProyek.png" alt="Proyek E-commerce Akademis">
-        </div>
-        <div class="academic-project-details">
-            <h3>Penjualan E-commerce Gadget Berbasis WebSite</h3>
-            <p>Sebuah platform e-commerce fungsional penuh yang dibangun dari awal untuk penjualan gadget. Proyek ini mencakup...</p>
-            <div class="project-buttons">
-                <a href="#" class="tombol-proyek btn-dark" data-modal-target="#ecommerce-modal">Lihat Detail</a>
-                <a href="https://github.com/SaktiBagja/Fasma" target="_blank" class="tombol-proyek btn-dark github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
+    <section class="works section-space" id="works">
+      <div class="section-wrap">
+        <div class="section-heading works-heading reveal"><div><p class="eyebrow">02 / SELECTED PROJECTS</p><h2>Things I've<br><span class="serif-accent">been making.</span></h2></div><p class="heading-note">A collection of experiments, academic work, and ideas brought to life.</p></div>
+        <div class="project-toolbar reveal"><div class="filter-list" id="projectFilters" aria-label="Filter kategori"><button class="filter-button active" data-filter="all">All <span id="allCount">0</span></button><button class="filter-button" data-filter="web">Web Dev</button><button class="filter-button" data-filter="design">Design</button><button class="filter-button" data-filter="marketing">Marketing</button><button class="filter-button" data-filter="academic">Academic</button></div><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input type="search" id="projectSearch" placeholder="Find a project..." aria-label="Cari project"></label></div>
+        <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No projects found. Try another keyword or category.</p>
+        <p class="project-footnote">MORE PROJECTS, MORE STORIES. <span>↗</span></p>
+      </div>
+    </section>
 
-<section id="coffee-project">
-    <div class="academic-project-card">
-        <div class="academic-project-image">
-            <img src="images/proyek-akademis.png" alt="Proyek Website Kopi"> </div>
-        <div class="academic-project-details">
-            <h3>Penjualan Kopi Berbasis WebSite</h3>
-            <p>Sebuah landing page untuk kedai kopi modern, dirancang untuk menampilkan produk dan informasi brand secara menarik...</p>
-            <div class="project-buttons">
-                <a href="#" class="tombol-proyek btn-dark" data-modal-target="#kopi-modal">Lihat Detail</a>
-                <a href="https://github.com/SaktiBagja/Kufie-web" target="_blank" class="tombol-proyek btn-dark github-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-            </div>
+    <section class="skills section-wrap section-space" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">03 / MY TOOLBOX</p><h2>Curiosity is<br><span class="serif-accent">my superpower.</span></h2></div>
+      <div class="skills-layout">
+        <p class="skills-intro reveal">Tools are just the beginning. I believe the best skill is being willing to learn, adapt, and keep experimenting.</p>
+        <div class="skill-groups">
+          <div class="skill-group reveal"><div class="skill-group-title"><span>01</span><h3>Development</h3></div><div class="skill-pills"><span><i class="fa-brands fa-python"></i> Python</span><span><i class="fa-brands fa-php"></i> PHP / Laravel</span><span><i class="fa-brands fa-html5"></i> HTML</span><span><i class="fa-brands fa-css3-alt"></i> CSS</span><span><i class="fa-brands fa-js"></i> JavaScript</span></div></div>
+          <div class="skill-group reveal"><div class="skill-group-title"><span>02</span><h3>Productivity</h3></div><div class="skill-pills"><span><i class="fa-solid fa-file-excel"></i> Microsoft Office</span><span><i class="fa-brands fa-github"></i> GitHub</span></div></div>
+          <div class="skill-group reveal"><div class="skill-group-title"><span>03</span><h3>Currently exploring</h3></div><div class="skill-pills"><span>UI / UX</span><span>Responsive Design</span><span>Creative Development</span></div></div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<div class="modal" id="ecommerce-modal">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <div class="modal-body">
-            <img src="images/GambarProyek.png" alt="Gambar Proyek E-commerce" class="modal-img">
-            <h2>Penjualan E-commerce Gadget Berbasis WebSite</h2>
-            <div class="project-details">
-                <p>
-                    Sebuah platform e-commerce fungsional penuh yang dibangun dari awal untuk penjualan gadget. Proyek ini mencakup seluruh alur belanja online, mulai dari penelusuran produk oleh pengguna hingga manajemen pesanan oleh admin.
-                </p>
-                
-                <h3>Fitur Utama:</h3>
-                <ul>
-                    <li><i class="fas fa-check-circle"></i> Otentikasi Pengguna (Login & Registrasi)</li>
-                    <li><i class="fas fa-check-circle"></i> Katalog Produk dengan Pencarian dan Filter</li>
-                    <li><i class="fas fa-check-circle"></i> Keranjang Belanja dan Proses Checkout</li>
-                    <li><i class="fas fa-check-circle"></i> Integrasi Pembayaran (Simulasi)</li>
-                    <li><i class="fas fa-check-circle"></i> Panel Admin untuk Manajemen Produk dan Pesanan</li>
-                </ul>
+    <section class="certificates section-space" id="certificates"><div class="section-wrap">
+      <div class="section-heading reveal"><p class="eyebrow">04 / MILESTONES</p><h2>Little wins,<br><span class="serif-accent">big lessons.</span></h2></div>
+      <div class="certificate-grid" id="certificateGrid">
+        <button class="certificate-item reveal" data-image="images/Sertifikat kompetensi.png" data-title="Sertifikat Kompetensi"><img src="images/Sertifikat kompetensi.png" alt="Sertifikat kompetensi" loading="lazy"><span>01 / Kompetensi <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+        <button class="certificate-item reveal" data-image="images/Sertifikat Orientasi akademik.png" data-title="Sertifikat Orientasi Akademik"><img src="images/Sertifikat Orientasi akademik.png" alt="Sertifikat orientasi akademik" loading="lazy"><span>02 / Orientasi Akademik <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+        <button class="certificate-item reveal" data-image="images/SertifikatUjikomSMK.jpg" data-title="Sertifikat Uji Kompetensi"><img src="images/SertifikatUjikomSMK.jpg" alt="Sertifikat uji kompetensi" loading="lazy"><span>03 / Uji Kompetensi <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+        <button class="certificate-item reveal" data-image="images/SertifikatPKL.jpg" data-title="Sertifikat PKL"><img src="images/SertifikatPKL.jpg" alt="Sertifikat PKL" loading="lazy"><span>04 / Praktik Kerja <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+        <button class="certificate-item reveal" data-image="images/Sertifikat Seminar Motivasi.png" data-title="Sertifikat Seminar Motivasi"><img src="images/Sertifikat Seminar Motivasi.png" alt="Sertifikat seminar motivasi" loading="lazy"><span>05 / Seminar <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+        <button class="certificate-item reveal" data-image="images/Sertifikat wajib entrepreneur.png" data-title="Sertifikat Wajib Entrepreneur"><img src="images/Sertifikat wajib entrepreneur.png" alt="Sertifikat wajib entrepreneur" loading="lazy"><span>06 / Entrepreneur <i class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+        <button class="certificate-item reveal"
+                data-image="images/SertifikatUjikomProgramer.jpeg"
+                data-title="Sertifikat Uji Kompetensi Programmer">
 
-                <h3>Teknologi yang Digunakan:</h3>
-                <div class="tech-stack">
-                    <span>PHP Laravel</span>
-                    <span>MySQL</span>
-                    <span>HTML5</span>
-                    <span>CSS3</span>
-                    <span>JavaScript</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
+       <img
+        src="images/SertifikatUjikomProgramer.jpeg"
+        alt="Sertifikat Uji Kompetensi Programmer"
+        loading="lazy"
+    >
 
-<div class="modal" id="kopi-modal">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <div class="modal-body">
-            <img src="images/proyek-akademis.png" alt="Gambar Proyek Kopi" class="modal-img"> <h2>Penjualan Kopi Berbasis WebSite</h2>
-            <div class="project-details">
-                <p>
-                    Sebuah landing page untuk kedai kopi modern ☕, dirancang untuk menampilkan produk dan informasi brand secara menarik. Proyek ini dibangun dari awal menggunakan HTML5 untuk struktur, CSS3 untuk styling, dan JavaScript untuk menambahkan interaktivitas dinamis pada halaman.
-                </p>
-                <h3>Teknologi yang Digunakan:</h3>
-                <div class="tech-stack">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
+    <span>
+        07 / Uji Kompetensi Programmer
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </span>
+</button>
+      </div>
+    </div></section>
 
+    <section class="contact section-space" id="contact"><div class="section-wrap contact-grid">
+      <div class="contact-copy reveal"><p class="eyebrow">05 / SAY HELLO</p><h2>Have an idea?<br><span class="serif-accent">Let's talk.</span></h2><p>Open to conversations, collaborations, and new opportunities. Feel free to reach out!</p><div class="contact-links"><a href="mailto:saktibagja24@gmail.com"><i class="fa-regular fa-envelope"></i> saktibagja24@gmail.com</a><a href="https://wa.me/62895365520368" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a><span><i class="fa-solid fa-location-dot"></i> Bogor, Indonesia</span></div></div>
+      <form class="contact-form reveal" action="https://formspree.io/f/xldnykvl" method="POST"><div class="form-top"><span>DROP A MESSAGE</span><span>✳</span></div><label for="nama">Your name</label><input type="text" id="nama" name="nama" placeholder="Name" autocomplete="name" required><label for="email">Your email</label><input type="email" id="email" name="email" placeholder="email@example.com" autocomplete="email" required><label for="pesan">Your message</label><textarea id="pesan" name="pesan" rows="4" placeholder="Tell me what's on your mind..." required></textarea><button class="button button-orange" type="submit">Send message <i class="fa-solid fa-arrow-up-right-from-square"></i></button><p class="form-note">The form is sent using Formspree.</p></form>
+    </div></section>
+  </main>
 
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#top">sakti<span>.</span>b</a><p>Made with curiosity & a little bit of coffee.</p><a href="#top" class="back-top">BACK TO TOP ↑</a><small>© <span id="currentYear">2026</span> Sakti Bagja. All rights reserved.</small></div></footer>
 
-        <section id="kontak" data-aos="fade-up">
-            <h2>Kontak Saya</h2>
-            <div class="kontak-container" data-aos="zoom-in">
-                <div class="info-kontak">
-                    <h3>Informasi Kontak</h3>
-                    <p><i class="fab fa-whatsapp"></i> 0895-3655-20368</p>
-                    <p><i class="fas fa-envelope"></i> saktibagja24@gmail.com</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Kota Bogor, Indonesia</p>
-                </div>
-                <div class="form-kontak">
-    <h3>Kirim Pesan</h3>
-    
-    <form action="https://formspree.io/f/xldnykvl" method="POST">
-        
-        <div class="form-group">
-            <label for="nama">Nama:</label>
-            <input type="text" id="nama" name="nama" required>
-        </div>
-        <div class="form-group">
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-group">
-            <label for="pesan">Pesan:</label>
-            <textarea id="pesan" name="pesan" rows="5" required></textarea>
-        </div>
-        <button type="submit" class="tombol-kirim">Kirim</button>
-    </form>
-</div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2025 Sakti Bagja. All rights reserved.</p>
-    </footer>
-
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    
-    <script src="script.js"></script>
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle"><button class="dialog-close" type="button" aria-label="Tutup detail"><i class="fa-solid fa-xmark"></i></button><div class="dialog-content" id="dialogContent"></div></dialog>
+  <dialog class="image-dialog" id="imageDialog"><button class="dialog-close" type="button" aria-label="Tutup gambar"><i class="fa-solid fa-xmark"></i></button><img id="lightboxImage" src="" alt=""><p id="lightboxCaption"></p></dialog>
+  <button class="back-to-top-floating" id="backToTop" type="button" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js" defer></script>
 </body>
 </html>
