@@ -102,7 +102,7 @@ const PROJECTS = [
   categoryLabel: 'WEB DEVELOPMENT',
   year: '2026',
   description: 'A web-based information platform developed for the Protocol and Leadership Communication Division (Prokompim) of the Regional Secretariat of Bogor City. The website provides public information about the division, its history, activities, documentation, and official communications to support information accessibility and transparency.',
-  image: 'images/GambarProyek.3.png',
+  image: 'images/GambarProyek3.png',
   visual: 'PROKOMPIM\nKOTA BOGOR',
   color: '#dce8cf',
   role: 'Website development',
