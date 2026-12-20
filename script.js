@@ -94,24 +94,34 @@ const PROJECTS = [
   github: 'https://github.com/SaktiBagja/SmartBOM',
   demo: ''
 },
-  /* TEMPLATE PROJECT BARU — salin objek ini, lalu isi datanya.
-  ,{
-    id: 'nama-project',
-    title: 'Nama Project',
-    category: ['design'], // isi satu atau beberapa: web | design | marketing | academic
-    categoryLabel: 'DESIGN',
-    year: '2026',
-    description: 'Ceritakan tujuan dan gambaran project ini.',
-    image: 'images/projects/nama-project.jpg',
-    visual: 'PROJECT\nTITLE', // fallback jika gambar belum tersedia
-    color: '#a78bfa',
-    role: 'My role',
-    tools: ['Figma', 'Canva'],
-    features: ['Hal yang dikerjakan', 'Hasil atau fitur utama'],
-    github: '',
-    demo: 'https://alamat-demo-project.com'
-  }
-  */
+ 
+{
+  id: 'prokompim-kota-bogor',
+  title: 'Prokompim — Kota Bogor Information Website',
+  category: ['web'],
+  categoryLabel: 'WEB DEVELOPMENT',
+  year: '2026',
+  description: 'A web-based information platform developed for the Protocol and Leadership Communication Division (Prokompim) of the Regional Secretariat of Bogor City. The website provides public information about the division, its history, activities, documentation, and official communications to support information accessibility and transparency.',
+  image: 'images/GambarProyek.3.png',
+  visual: 'PROKOMPIM\nKOTA BOGOR',
+  color: '#dce8cf',
+  role: 'Website development',
+  tools: [
+    'PHP',
+    'JavaScript',
+    'HTML',
+    'CSS'
+  ],
+  features: [
+    'Information about the Prokompim division',
+    'History and organizational profile',
+    'News and activity publications',
+    'Photo gallery and activity documentation',
+    'Official contact information'
+  ],
+  github: 'https://github.com/SaktiBagja/Prokompim',
+  demo: ''
+},
 ];
 
 const $ = (selector, parent = document) => parent.querySelector(selector);
